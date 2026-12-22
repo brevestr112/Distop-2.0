@@ -152,3 +152,8 @@ WantedBy=multi-user.target
 sudo systemctl daemon-reload
 sudo systemctl enable --now distop
 ```
+## Безопасность и ограничения
+
+- Учебный проект, не для продакшена.
+- Шифруется канал клиент↔сервер; сервер видит открытый текст — это не E2E.
+- Проверки и находки: см. `audit_notes.md`.
